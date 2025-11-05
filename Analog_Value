@@ -1,0 +1,12 @@
+int SensorValue;
+int SensorPin=A5;
+
+void setup(){
+  Serial.begin(9600);
+}
+
+void loop(){
+  SensorValue=analogRead(SensorPin);
+  Serial.println(SensorValue);
+ delay(300);
+}
